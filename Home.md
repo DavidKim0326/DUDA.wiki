@@ -27,4 +27,4 @@ DUDA (named after moles - "two-duh-ji" in Korean) guards isolation boundaries in
 
 ## Version
 
-Current: **v2.1.0** | [Changelog](Changelog)
+Current: **v2.1.1** | [Changelog](Changelog)

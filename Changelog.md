@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.1.1 (2026-03-14)
+
+### Improved
+- **SKILL.md tuned to skill-creator standards** (718 → 359 lines)
+  - Description 35줄 → 10줄 압축 + pushy 트리거
+  - 4축 Trust Score → `references/trust-scoring.md` 분리
+  - Memory System → `references/memory.md` 분리
+  - Why 설명 전면 추가 (95점 근거, 가중치 이유 등)
+  - Progressive Disclosure: 4개 reference 파일 3-tier 로딩
+
+### Fixed
+- README 버전 배지 2.1.0 → 2.1.1
+- Project Structure에 누락된 reference 파일 3개 추가
+
 ## v2.1.0 (2026-03-14)
 
 ### New: SCOPE Mode
